@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "setuptools-scm>=8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scriptbreak"
+version = "0.1.0"
+description = "AI-powered screenplay breakdown using Ollama. Parse Fountain scripts, extract production elements per scene."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Brais Revalderia"}]
+keywords = ["screenplay", "breakdown", "fountain", "ollama", "film", "production"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "rich>=13.0",
+    "click>=8.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+scriptbreak = "scriptbreak.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
